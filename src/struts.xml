@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!DOCTYPE struts PUBLIC   
+     "-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"   
+     "http://struts.apache.org/dtds/struts-2.0.dtd">
+     
+     
+<struts>
+    <package name="liu" extends="struts-default">
+    <!-- sysuser -->
+	<action name="adminLogin" class="SysuserAction" method="adminLogin">
+	        <result name="success">/admin/index.jsp</result>
+	        <result name="error">/admin/login.jsp</result>
+	</action>
+	<action name="adminPwdEdit" class="SysuserAction" method="adminPwdEdit">
+	        <result name="success">/admin/updatepwd.jsp</result>
+	        <result name="erro">/admin/updatepwd.jsp</result>
+	</action>
+	<action name="adminExit" class="SysuserAction" method="adminExit">
+	        <result name="success">/admin/login.jsp</result>
+	</action>
+	<action name="adminnamecheck" class="SysuserAction" method="adminnamecheck">
+	        <result name="success">/admin/useradd.jsp</result>
+	</action>
+	<action name="useradd" class="SysuserAction" method="useradd">
+	        <result name="success">/admin/userlist.jsp</result>
+	</action>
+	<action name="useredit" class="SysuserAction" method="useredit">
+	        <result name="success">/admin/userlist.jsp</result>
+	</action>
+	
+	<action name="updateGrinfo" class="SysuserAction" method="updateGrinfo">
+	        <result name="success">/admin/grinfo.jsp</result>
+	</action>
+	
+	
+	<!-- member -->
+	<action name="usernamecheck" class="MemberAction" method="usernamecheck">
+	</action>
+	
+	<action name="regMember" class="MemberAction" method="regMember">
+	        <result name="success">/register.jsp</result>
+	</action>
+	<action name="memberLogin" class="MemberAction" method="memberLogin">
+	        <result name="success">/index.jsp</result>
+	</action>
+	
+	<action name="memberExit" class="MemberAction" method="memberExit">
+	        <result name="success">/index.jsp</result>
+	</action>
+	
+	<action name="memberEdit" class="MemberAction" method="memberEdit">
+	        <result name="success">/memberinfo.jsp</result>
+	</action>
+	
+	<action name="upassEdit" class="MemberAction" method="upassEdit">
+	        <result name="success">/upass.jsp</result>
+	</action>
+	
+	<action name="forgetpwd" class="MemberAction" method="forgetpwd">
+	        <result name="success">/forgetpwd.jsp</result>
+	</action>
+	
+	
+	<!-- imgadv -->
+	<action name="imgadvAdd" class="ImgadvAction" method="imgadvAdd">
+	        <result name="success">/admin/imgadvlist.jsp</result>
+	</action>
+	
+	<!-- protype -->
+	<action name="fprotypeAdd" class="ProtypeAction" method="fprotypeAdd">
+	        <result name="success">/admin/protypelist.jsp</result>
+	</action>
+	<action name="fprotypeEdit" class="ProtypeAction" method="fprotypeEdit">
+	        <result name="success">/admin/protypelist.jsp</result>
+	</action>
+	<action name="searchsontype" class="ProtypeAction" method="searchsontype">
+	</action>
+	
+	
+	
+	
+	<!-- news -->
+	<action name="newsAdd" class="NewsAction" method="newsAdd">
+	   		<result name="success">/admin/newslist.jsp</result>
+	</action>
+	
+	<action name="newsEdit" class="NewsAction" method="newsEdit">
+			<result name="success">/admin/newslist.jsp</result>
+	</action>
+	<action name="newsDel" class="NewsAction" method="newsDel">
+			<result name="success">/admin/newslist.jsp</result>
+	</action>
+	
+	<!-- pingjia -->
+	<action name="pingjiaAdd" class="PingjiaAction" method="pingjiaAdd">
+	   		<result name="success">/jd_details.jsp</result>
+	</action>
+	
+	<!-- chat -->
+	<action name="chatAdd" class="ChatAction" method="chatAdd">
+	   		<result name="success">/chatlist.jsp</result>
+	</action>
+	
+	<action name="chatHf" class="ChatAction" method="chatHf">
+	   		<result name="success">/admin/chatlist.jsp</result>
+	</action>
+	
+	
+	
+	
+	<action name="jdinfoAdd" class="JdinfoAction" method="jdinfoAdd">
+		<result name="success">/admin/jdinfolist.jsp</result>
+	</action>
+	<action name="jdinfoEdit" class="JdinfoAction" method="jdinfoEdit">
+		<result name="success">/admin/jdinfolist.jsp</result>
+	</action>
+	
+	
+	<action name="yjinfoAdd" class="YjinfoAction" method="yjinfoAdd">
+		<result name="success">/myyjlist.jsp</result>
+	</action>
+	<action name="yjinfoEdit" class="YjinfoAction" method="yjinfoEdit">
+		<result name="success">/myyjlist.jsp</result>
+	</action>
+	<action name="yjinfoEdit1" class="YjinfoAction" method="yjinfoEdit1">
+		<result name="success">/admin/yjinfolist.jsp</result>
+	</action>
+	
+	
+	<action name="pjAdd" class="PjAction" method="pjAdd">
+	   		<result name="success">/yj_details.jsp</result>
+	</action>
+	
+	<action name="bwlAdd" class="BwlAction" method="bwlAdd">
+		<result name="success">/bwllist.jsp</result>
+	</action>
+	<action name="bwlEdit" class="BwlAction" method="bwlEdit">
+		<result name="success">/bwllist.jsp</result>
+	</action>
+	
+	<action name="activeAdd" class="ActivesAction" method="activeAdd">
+		<result name="success">/myactivelist.jsp</result>
+	</action>
+	<action name="activeEdit" class="ActivesAction" method="activeEdit">
+		<result name="success">/myactivelist.jsp</result>
+	</action>
+	
+	<action name="bmAdd" class="BminfoAction" method="bmAdd">
+		<result name="success">/active_details.jsp</result>
+	</action>
+	
+	
+	<action name="hotelAdd" class="HotelinfoAction" method="hotelAdd">
+		<result name="success">/admin/hotellist.jsp</result>
+	</action>
+	<action name="hotelEdit" class="HotelinfoAction" method="hotelEdit">
+		<result name="success">/admin/hotellist.jsp</result>
+	</action>
+	
+    </package>
+</struts>
